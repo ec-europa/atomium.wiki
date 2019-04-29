@@ -1,4 +1,4 @@
-## Install docker
+## Install docker-ce
 
 Follow the steps on https://linuxize.com/post/how-to-install-and-use-docker-on-ubuntu-18-04/
 
@@ -32,6 +32,23 @@ Some warnings might occur:
 > level=warning msg="Your kernel does not support cgroup rt runtime"
 > ```
 
+## Install pip3 + docker-compose
+
+See https://stackoverflow.com/questions/49839028/how-to-upgrade-docker-compose-to-latest-version
+```
+sudo apt install python3-pip
+pip3 install docker-compose
+docker-compose -v
+```
+The output will look as if docker-compose was not installed.
+Fear not! You only need to logout from the system, and login again, so that docker-compose is added to the path!
+
+```
+docker-compose-v
+```
+> docker-compose version 1.24.0, build 0aa5906
+
+
 ## Install atomium
 
     cd /path/to/my/php/projects
@@ -39,4 +56,8 @@ Some warnings might occur:
     cd atomium
     git checkout 7.x-2.x
     docker-compose up
+
+or this to run in background:
+
+    docker-compose up -d
     
