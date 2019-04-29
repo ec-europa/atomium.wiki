@@ -55,9 +55,18 @@ docker-compose-v
     git clone git@github.com:ec-europa/atomium.git
     cd atomium
     git checkout 7.x-2.x
+
+From here on these are just the commands mentioned in Atomium's README.md.
+
     docker-compose up
 
 or this to run in background:
 
     docker-compose up -d
+
+Download dependencies and install Drupal:
+
+    docker-compose exec web composer install
+    docker-compose exec web ./vendor/bin/run drupal:site-install
+
     
