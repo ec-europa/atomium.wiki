@@ -13,6 +13,7 @@ sudo apt install docker-ce
 sudo systemctl status docker
 ```
 
+> ```
 > ● docker.service - Docker Application Container Engine
 >    Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
 >    Active: active (running) since Mon 2019-04-29 16:17:27 CEST; 20s ago
@@ -21,12 +22,15 @@ sudo systemctl status docker
 >     Tasks: 16
 >    CGroup: /system.slice/docker.service
 >            └─12366 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+> ```
 
 Some warnings might occur:
 
+> ```
 > level=warning msg="Your kernel does not support swap memory limit"
 > level=warning msg="Your kernel does not support cgroup rt period"
 > level=warning msg="Your kernel does not support cgroup rt runtime"
+> ```
 
 ## Install atomium
 
